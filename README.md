@@ -2,7 +2,7 @@
 
 **Backend Engineer · Java, Go & Python · Testing and reliability of AI-enabled systems**
 
-Nairobi, Kenya · open to remote roles
+Nairobi, Kenya · open to remote | hybrid | remote roles
 
 ---
 
