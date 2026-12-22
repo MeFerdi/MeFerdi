@@ -8,9 +8,10 @@ Nairobi, Kenya · open to remote work
 
 ## About
 
-Backend engineer working mainly in Go, Java and Python. I have built and maintained Go and Python services for fintech and talent-management platforms, including payment event processing, transaction workflows and data pipelines. I am completing Product Engineering training at Kood/Nairobi (Java on the backend, TypeScript on the frontend).
+Hello there, I am a backend developer with some years of experience, currently completing Product Engineering training at Kood/Nairobi (Java for backend, TypeScript for Frontend).
 
 Lately I've been going lower level and learning security research: how systems get attacked, and how AI-enabled software fails. I build small projects to understand things properly, and each one ships with tests that can fail.
+I'll update this page with the challenges I've participated in as i proceed with the journey. Thanks
 
 ---
 
@@ -24,8 +25,6 @@ Lately I've been going lower level and learning security research: how systems g
 | [rag-knowledge-assistant](https://github.com/MeFerdi/rag-knowledge-assistant) | TypeScript | Question answering with machine-verified citations and an evaluation harness that fails CI when a metric drops. Includes a planted prompt injection to test the defence. |
 | [autonomous-qa-agent](https://github.com/MeFerdi/autonomous-qa-agent) | TypeScript | Deterministic Playwright checks find the failure; an AI agent explains it and files a structured bug report. Diagnosis is checked against a mock storefront with switchable bugs. |
 | [tweet-audit](https://github.com/MeFerdi/tweet-audit) | Go | Resumable, rate-limited pipeline that reviews an X archive in batches and recovers from interruption. |
-
-Learning in the open: [exercism-java](https://github.com/MeFerdi/exercism-java).
 
 ---
 
